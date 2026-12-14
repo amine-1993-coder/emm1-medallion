@@ -1,0 +1,62 @@
+table,rows_written,written_at,reason
+links_by_caption,9996,2026-12-14T00:27:34+00:00,initial load
+links_by_item,9996,2026-12-14T00:27:44+00:00,initial load
+precision_by_rank,6,2026-12-14T00:27:44+00:00,initial load
+trust_by_source,5,2026-12-14T00:27:45+00:00,initial load
+issues_by_type,10000,2026-12-14T00:27:53+00:00,initial load
+ratings_by_caption,4322,2026-12-14T00:27:59+00:00,initial load
+ratings_by_caption,500,2026-12-14T00:31:21+00:00,stream sink
+ratings_by_caption,500,2026-12-14T00:31:22+00:00,stream sink
+precision_by_rank,6,2026-12-14T00:32:41+00:00,refresh
+trust_by_source,5,2026-12-14T00:32:41+00:00,refresh
+links_by_caption,489984,2026-12-14T02:02:04+00:00,reload (--force)
+links_by_item,489984,2026-12-14T02:09:18+00:00,reload (--force)
+precision_by_rank,6,2026-12-14T02:09:18+00:00,reload (--force)
+trust_by_source,5,2026-12-14T02:09:18+00:00,reload (--force)
+issues_by_type,21862,2026-12-14T02:09:37+00:00,reload (--force)
+ratings_by_caption,224296,2026-12-14T02:12:55+00:00,reload (--force)
+issues_by_type,21862,2026-12-14T02:20:28+00:00,reload (--force)
+ratings_by_caption,224296,2026-12-14T02:28:06+00:00,reload (--force)
+precision_by_rank,6,2026-12-14T02:35:13+00:00,refresh
+trust_by_source,5,2026-12-14T02:35:13+00:00,refresh
+precision_by_rank,6,2026-12-14T02:36:20+00:00,refresh
+trust_by_source,5,2026-12-14T02:36:20+00:00,refresh
+precision_by_rank,6,2026-12-14T02:37:26+00:00,refresh
+trust_by_source,5,2026-12-14T02:37:26+00:00,refresh
+precision_by_rank,6,2026-12-14T02:38:33+00:00,refresh
+trust_by_source,5,2026-12-14T02:38:33+00:00,refresh
+precision_by_rank,6,2026-12-14T02:39:38+00:00,refresh
+trust_by_source,5,2026-12-14T02:39:38+00:00,refresh
+precision_by_rank,6,2026-12-14T02:40:44+00:00,refresh
+trust_by_source,5,2026-12-14T02:40:44+00:00,refresh
+precision_by_rank,6,2026-12-14T02:41:48+00:00,refresh
+trust_by_source,5,2026-12-14T02:41:48+00:00,refresh
+ratings_by_caption,500,2026-12-14T02:42:05+00:00,stream sink
+ratings_by_caption,500,2026-12-14T02:42:07+00:00,stream sink
+ratings_by_caption,500,2026-12-14T02:42:07+00:00,stream sink
+ratings_by_caption,500,2026-12-14T02:42:08+00:00,stream sink
+ratings_by_caption,500,2026-12-14T02:42:09+00:00,stream sink
+ratings_by_caption,500,2026-12-14T02:42:10+00:00,stream sink
+ratings_by_caption,500,2026-12-14T02:42:11+00:00,stream sink
+ratings_by_caption,500,2026-12-14T02:42:12+00:00,stream sink
+ratings_by_caption,500,2026-12-14T02:42:12+00:00,stream sink
+ratings_by_caption,500,2026-12-14T02:42:13+00:00,stream sink
+ratings_by_caption,500,2026-12-14T02:42:14+00:00,stream sink
+ratings_by_caption,500,2026-12-14T02:42:15+00:00,stream sink
+ratings_by_caption,500,2026-12-14T02:42:16+00:00,stream sink
+ratings_by_caption,500,2026-12-14T02:42:17+00:00,stream sink
+ratings_by_caption,500,2026-12-14T02:42:18+00:00,stream sink
+ratings_by_caption,500,2026-12-14T02:42:19+00:00,stream sink
+ratings_by_caption,500,2026-12-14T02:42:20+00:00,stream sink
+ratings_by_caption,500,2026-12-14T02:42:21+00:00,stream sink
+ratings_by_caption,500,2026-12-14T02:42:22+00:00,stream sink
+ratings_by_caption,500,2026-12-14T02:42:22+00:00,stream sink
+precision_by_rank,6,2026-12-14T02:43:29+00:00,refresh
+trust_by_source,5,2026-12-14T02:43:29+00:00,refresh
+precision_by_rank,6,2026-12-14T02:44:35+00:00,refresh
+trust_by_source,5,2026-12-14T02:44:35+00:00,refresh
+precision_by_rank,6,2026-12-14T02:45:41+00:00,refresh
+trust_by_source,5,2026-12-14T02:45:41+00:00,refresh
+links_by_caption,102780,2026-12-14T21:03:18+00:00,media sample refresh (upsert)
+links_by_item,102780,2026-12-14T21:21:50+00:00,media sample refresh (upsert)
+issues_by_type,31,2026-12-14T21:21:51+00:00,media sample refresh (upsert)

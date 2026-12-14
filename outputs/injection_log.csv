@@ -1,0 +1,289 @@
+seq,rating_id,error_type,detail,injected_at
+3,r0441485-bad,missing_field,text_id removed,2026-12-14T02:35:59.259757+00:00
+11,r0441601-bad,invalid_code,rating_code set to 4,2026-12-14T02:35:59.269013+00:00
+14,r0441650-bad,invalid_code,rating_code set to -1,2026-12-14T02:35:59.328935+00:00
+19,r0441877-bad,invalid_code,rating_code set to -1,2026-12-14T02:35:59.429618+00:00
+99,r0443822-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:36:01.029261+00:00
+107,r0443921-bad,missing_field,text_id removed,2026-12-14T02:36:01.189724+00:00
+152,r0444967-bad,invalid_code,rating_code set to 4,2026-12-14T02:36:02.089186+00:00
+154,r0444982-bad,unknown_id,text_id set to 999999999,2026-12-14T02:36:02.129034+00:00
+193,r0445877-bad,unknown_id,text_id set to 999999999,2026-12-14T02:36:02.909143+00:00
+261,r0447489-bad,missing_field,rating_code removed,2026-12-14T02:36:04.269095+00:00
+280,r0447979-bad,invalid_code,rating_code set to 7,2026-12-14T02:36:04.649351+00:00
+341,r0449686-bad,missing_field,text_id removed,2026-12-14T02:36:05.869128+00:00
+464,r0452552,duplicate,exact copy of seq 464,2026-12-14T02:36:08.349780+00:00
+549,r0454625,duplicate,exact copy of seq 549,2026-12-14T02:36:10.049164+00:00
+576,r0455324-bad,missing_field,text_id removed,2026-12-14T02:36:10.569263+00:00
+594,r0455675-bad,missing_field,text_id removed,2026-12-14T02:36:10.928955+00:00
+633,r0456544-bad,missing_field,rated_at removed,2026-12-14T02:36:11.709527+00:00
+706,r0458141-bad,invalid_code,rating_code set to 0,2026-12-14T02:36:13.169695+00:00
+864,r0461966,duplicate,exact copy of seq 864,2026-12-14T02:36:16.352436+00:00
+939,r0464046-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:36:17.829525+00:00
+1020,r0465285-bad,missing_field,rating_code removed,2026-12-14T02:36:19.449048+00:00
+1111,r0467258-bad,missing_field,annotated_item_id removed,2026-12-14T02:36:21.271245+00:00
+1290,r0471607-bad,missing_field,text_id removed,2026-12-14T02:36:24.848970+00:00
+1374,r0473751-bad,invalid_code,rating_code set to 4,2026-12-14T02:36:26.529603+00:00
+1389,r0474122-bad,invalid_code,rating_code set to 4,2026-12-14T02:36:26.829335+00:00
+1392,r0474137-bad,missing_field,text_id removed,2026-12-14T02:36:26.889155+00:00
+1402,r0474350,duplicate,exact copy of seq 1402,2026-12-14T02:36:27.109739+00:00
+1501,r0476880-bad,invalid_code,rating_code set to -1,2026-12-14T02:36:29.068956+00:00
+1648,r0480261-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:36:32.008978+00:00
+1693,r0481453-bad,missing_field,rating_code removed,2026-12-14T02:36:32.909122+00:00
+1699,r0481579,duplicate,exact copy of seq 1699,2026-12-14T02:36:33.049084+00:00
+1832,r0484820-bad,missing_field,annotated_item_id removed,2026-12-14T02:36:35.689313+00:00
+1853,r0485161-bad,missing_field,text_id removed,2026-12-14T02:36:36.108846+00:00
+1939,r0487450-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:36:37.829139+00:00
+2054,r0490495,duplicate,exact copy of seq 2054,2026-12-14T02:36:40.148865+00:00
+2083,r0491240-bad,invalid_code,rating_code set to 4,2026-12-14T02:36:40.709276+00:00
+2093,r0491504,duplicate,exact copy of seq 2093,2026-12-14T02:36:40.929716+00:00
+2096,r0491542-bad,missing_field,annotated_item_id removed,2026-12-14T02:36:40.969194+00:00
+2097,r0491561,duplicate,exact copy of seq 2097,2026-12-14T02:36:41.009011+00:00
+2124,r0492222-bad,invalid_code,rating_code set to 0,2026-12-14T02:36:41.529441+00:00
+2172,r0493412-bad,missing_field,rated_at removed,2026-12-14T02:36:42.488866+00:00
+2191,r0493785-bad,missing_field,rated_at removed,2026-12-14T02:36:42.869249+00:00
+2200,r0493914-bad,missing_field,rating_code removed,2026-12-14T02:36:43.048945+00:00
+2204,r0493982,duplicate,exact copy of seq 2204,2026-12-14T02:36:43.148896+00:00
+2300,r0496807-bad,missing_field,text_id removed,2026-12-14T02:36:45.049836+00:00
+2312,r0497002-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:36:45.289322+00:00
+2345,r0497843-bad,invalid_code,rating_code set to -1,2026-12-14T02:36:45.949002+00:00
+2395,r0498952-bad,invalid_code,rating_code set to 4,2026-12-14T02:36:46.949537+00:00
+2485,r0501193-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:36:48.749068+00:00
+2507,r0501786-bad,invalid_code,rating_code set to -1,2026-12-14T02:36:49.189156+00:00
+2535,r0502395-bad,missing_field,rating_code removed,2026-12-14T02:36:49.749280+00:00
+2553,r0502701-bad,invalid_code,rating_code set to -1,2026-12-14T02:36:50.109035+00:00
+2576,r0503090-bad,missing_field,text_id removed,2026-12-14T02:36:50.569076+00:00
+2601,r0503848-bad,unknown_id,text_id set to 999999999,2026-12-14T02:36:51.069354+00:00
+2650,r0505154,duplicate,exact copy of seq 2650,2026-12-14T02:36:52.069736+00:00
+2699,r0506153-bad,invalid_code,rating_code set to 7,2026-12-14T02:36:53.029103+00:00
+2711,r0506370,duplicate,exact copy of seq 2711,2026-12-14T02:36:53.289327+00:00
+2714,r0506384-bad,missing_field,rating_code removed,2026-12-14T02:36:53.329106+00:00
+2716,r0506465,duplicate,exact copy of seq 2716,2026-12-14T02:36:53.389552+00:00
+2787,r0507842-bad,invalid_code,rating_code set to 4,2026-12-14T02:36:54.788844+00:00
+2831,r0508722,duplicate,exact copy of seq 2831,2026-12-14T02:36:55.689268+00:00
+2870,r0509573-bad,missing_field,text_id removed,2026-12-14T02:36:56.449191+00:00
+2883,r0509811-bad,invalid_code,rating_code set to 4,2026-12-14T02:36:56.709135+00:00
+2918,r0510387,duplicate,exact copy of seq 2918,2026-12-14T02:36:57.429282+00:00
+2941,r0510847-bad,invalid_code,rating_code set to 4,2026-12-14T02:36:57.869142+00:00
+2963,r0511148-bad,missing_field,rating_code removed,2026-12-14T02:36:58.308965+00:00
+2999,r0512171-bad,invalid_code,rating_code set to 7,2026-12-14T02:36:59.029229+00:00
+3064,r0513711,duplicate,exact copy of seq 3064,2026-12-14T02:37:00.349360+00:00
+3148,r0515425-bad,unknown_id,text_id set to 999999999,2026-12-14T02:37:02.009189+00:00
+3179,r0516186-bad,missing_field,annotated_item_id removed,2026-12-14T02:37:02.629815+00:00
+3262,r0518096-bad,missing_field,text_id removed,2026-12-14T02:37:04.289071+00:00
+3278,r0518484-bad,missing_field,text_id removed,2026-12-14T02:37:04.609006+00:00
+3280,r0518500-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:37:04.648909+00:00
+3304,r0519098-bad,invalid_code,rating_code set to 4,2026-12-14T02:37:05.128979+00:00
+3307,r0519133-bad,invalid_code,rating_code set to 0,2026-12-14T02:37:05.188868+00:00
+3319,r0519350-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:37:05.429261+00:00
+3326,r0519598,duplicate,exact copy of seq 3326,2026-12-14T02:37:05.589258+00:00
+3352,r0520163-bad,unknown_id,text_id set to 999999999,2026-12-14T02:37:06.089393+00:00
+3406,r0521229-bad,invalid_code,rating_code set to -1,2026-12-14T02:37:07.168880+00:00
+3459,r0522327-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:37:08.229848+00:00
+3479,r0522911-bad,missing_field,annotated_item_id removed,2026-12-14T02:37:08.629569+00:00
+3507,r0523383-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:37:09.189400+00:00
+3563,r0524510-bad,invalid_code,rating_code set to 0,2026-12-14T02:37:10.309203+00:00
+3594,r0525349-bad,missing_field,text_id removed,2026-12-14T02:37:10.929212+00:00
+3651,r0526623-bad,missing_field,rated_at removed,2026-12-14T02:37:12.069324+00:00
+3664,r0526905-bad,missing_field,rated_at removed,2026-12-14T02:37:12.329060+00:00
+3689,r0527459-bad,missing_field,rating_code removed,2026-12-14T02:37:12.829115+00:00
+3701,r0527803-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:37:13.069024+00:00
+3703,r0527826-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:37:13.108950+00:00
+3733,r0528492,duplicate,exact copy of seq 3733,2026-12-14T02:37:13.729174+00:00
+3777,r0529469-bad,invalid_code,rating_code set to 4,2026-12-14T02:37:14.588922+00:00
+3820,r0530680-bad,invalid_code,rating_code set to 4,2026-12-14T02:37:15.449173+00:00
+3864,r0531526-bad,invalid_code,rating_code set to -1,2026-12-14T02:37:16.329045+00:00
+3882,r0531929-bad,unknown_id,text_id set to 999999999,2026-12-14T02:37:16.689412+00:00
+3895,r0532294-bad,missing_field,rating_code removed,2026-12-14T02:37:16.949746+00:00
+3914,r0532627,duplicate,exact copy of seq 3914,2026-12-14T02:37:17.348899+00:00
+3928,r0533039,duplicate,exact copy of seq 3928,2026-12-14T02:37:17.629409+00:00
+3956,r0533590-bad,invalid_code,rating_code set to 7,2026-12-14T02:37:18.169127+00:00
+4011,r0534619-bad,missing_field,text_id removed,2026-12-14T02:37:19.269636+00:00
+4020,r0534840-bad,invalid_code,rating_code set to 0,2026-12-14T02:37:19.449032+00:00
+4061,r0535533-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:37:20.269375+00:00
+4071,r0535779-bad,missing_field,text_id removed,2026-12-14T02:37:20.469857+00:00
+4099,r0536297-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:37:21.029067+00:00
+4124,r0536867-bad,invalid_code,rating_code set to -1,2026-12-14T02:37:21.552717+00:00
+4176,r0538017-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:37:22.590496+00:00
+4215,r0539057-bad,invalid_code,rating_code set to 7,2026-12-14T02:37:23.349432+00:00
+4224,r0539400,duplicate,exact copy of seq 4224,2026-12-14T02:37:23.549646+00:00
+4265,r0540414-bad,invalid_code,rating_code set to 7,2026-12-14T02:37:24.351251+00:00
+4307,r0541283-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:37:25.189637+00:00
+4364,r0542538-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:37:26.330051+00:00
+4409,r0543396,duplicate,exact copy of seq 4409,2026-12-14T02:37:27.249022+00:00
+4445,r0544282-bad,invalid_code,rating_code set to -1,2026-12-14T02:37:27.949129+00:00
+4503,r0545562-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:37:29.108946+00:00
+4512,r0545727-bad,missing_field,text_id removed,2026-12-14T02:37:29.289101+00:00
+4661,r0549021-bad,missing_field,annotated_item_id removed,2026-12-14T02:37:32.269785+00:00
+4672,r0549231-bad,missing_field,text_id removed,2026-12-14T02:37:32.489562+00:00
+4742,r0551301-bad,missing_field,rated_at removed,2026-12-14T02:37:33.889462+00:00
+4797,r0552603,duplicate,exact copy of seq 4797,2026-12-14T02:37:35.009023+00:00
+4840,r0553498,duplicate,exact copy of seq 4840,2026-12-14T02:37:35.869825+00:00
+4913,r0555302-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:37:37.310077+00:00
+4924,r0555399-bad,invalid_code,rating_code set to 7,2026-12-14T02:37:37.529526+00:00
+4956,r0556043-bad,missing_field,annotated_item_id removed,2026-12-14T02:37:38.169700+00:00
+5012,r0557127-bad,missing_field,text_id removed,2026-12-14T02:37:39.288942+00:00
+5022,r0557333-bad,unknown_id,text_id set to 999999999,2026-12-14T02:37:39.489132+00:00
+5035,r0557736-bad,unknown_id,text_id set to 999999999,2026-12-14T02:37:39.749365+00:00
+5149,r0560191-bad,missing_field,rating_code removed,2026-12-14T02:37:42.028948+00:00
+5170,r0560618,duplicate,exact copy of seq 5170,2026-12-14T02:37:42.469082+00:00
+5188,r0560969,duplicate,exact copy of seq 5188,2026-12-14T02:37:42.828919+00:00
+5250,r0562193-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:37:44.049745+00:00
+5289,r0563176,duplicate,exact copy of seq 5289,2026-12-14T02:37:44.848972+00:00
+5316,r0563727-bad,unknown_id,text_id set to 999999999,2026-12-14T02:37:45.369181+00:00
+5318,r0563775-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:37:45.408943+00:00
+5325,r0563964-bad,unknown_id,text_id set to 999999999,2026-12-14T02:37:45.548962+00:00
+5393,r0565462,duplicate,exact copy of seq 5393,2026-12-14T02:37:46.929728+00:00
+5423,r0566136-bad,invalid_code,rating_code set to -1,2026-12-14T02:37:47.509609+00:00
+5432,r0566535-bad,missing_field,rating_code removed,2026-12-14T02:37:47.689582+00:00
+5448,r0566958-bad,unknown_id,text_id set to 999999999,2026-12-14T02:37:48.008916+00:00
+5489,r0567797,duplicate,exact copy of seq 5489,2026-12-14T02:37:48.849032+00:00
+5493,r0567879-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:37:48.909746+00:00
+5514,r0568435-bad,invalid_code,rating_code set to 4,2026-12-14T02:37:49.329184+00:00
+5605,r0570564-bad,unknown_id,text_id set to 999999999,2026-12-14T02:37:51.149267+00:00
+5624,r0570828-bad,missing_field,text_id removed,2026-12-14T02:37:51.529729+00:00
+5628,r0570947,duplicate,exact copy of seq 5628,2026-12-14T02:37:51.628874+00:00
+5638,r0571161-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:37:51.808886+00:00
+5768,r0574416-bad,missing_field,annotated_item_id removed,2026-12-14T02:37:54.408883+00:00
+5794,r0575099,duplicate,exact copy of seq 5794,2026-12-14T02:37:54.949360+00:00
+5810,r0575474-bad,missing_field,annotated_item_id removed,2026-12-14T02:37:55.249014+00:00
+5835,r0575868-bad,missing_field,rated_at removed,2026-12-14T02:37:55.749381+00:00
+5862,r0576508-bad,missing_field,rated_at removed,2026-12-14T02:37:56.289123+00:00
+5905,r0577291-bad,missing_field,annotated_item_id removed,2026-12-14T02:37:57.149335+00:00
+5926,r0577846-bad,missing_field,annotated_item_id removed,2026-12-14T02:37:57.569117+00:00
+5946,r0578316,duplicate,exact copy of seq 5946,2026-12-14T02:37:57.989082+00:00
+5978,r0578953-bad,invalid_code,rating_code set to 4,2026-12-14T02:37:58.609422+00:00
+5983,r0578991-bad,unknown_id,text_id set to 999999999,2026-12-14T02:37:58.709066+00:00
+6020,r0580266,duplicate,exact copy of seq 6020,2026-12-14T02:37:59.469252+00:00
+6059,r0580981-bad,unknown_id,text_id set to 999999999,2026-12-14T02:38:00.229086+00:00
+6062,r0580993-bad,invalid_code,rating_code set to -1,2026-12-14T02:38:00.289403+00:00
+6079,r0581283-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:38:00.629651+00:00
+6136,r0582607,duplicate,exact copy of seq 6136,2026-12-14T02:38:01.788944+00:00
+6185,r0583600-bad,invalid_code,rating_code set to -1,2026-12-14T02:38:02.749041+00:00
+6233,r0584697-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:38:03.709758+00:00
+6281,r0585819-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:38:04.669011+00:00
+6329,r0586797-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:38:05.629384+00:00
+6405,r0588324-bad,invalid_code,rating_code set to 7,2026-12-14T02:38:07.149624+00:00
+6423,r0588718,duplicate,exact copy of seq 6423,2026-12-14T02:38:07.529247+00:00
+6495,r0590614-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:38:08.949088+00:00
+6500,r0590682,duplicate,exact copy of seq 6500,2026-12-14T02:38:09.069269+00:00
+6508,r0590776-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:38:09.209080+00:00
+6529,r0591173-bad,invalid_code,rating_code set to 4,2026-12-14T02:38:09.629180+00:00
+6585,r0592371,duplicate,exact copy of seq 6585,2026-12-14T02:38:10.768981+00:00
+6608,r0592795-bad,unknown_id,text_id set to 999999999,2026-12-14T02:38:11.209608+00:00
+6625,r0593174-bad,unknown_id,text_id set to 999999999,2026-12-14T02:38:11.549137+00:00
+6628,r0593228,duplicate,exact copy of seq 6628,2026-12-14T02:38:11.629434+00:00
+6640,r0593378-bad,invalid_code,rating_code set to 4,2026-12-14T02:38:11.849732+00:00
+6644,r0593451,duplicate,exact copy of seq 6644,2026-12-14T02:38:11.949163+00:00
+6651,r0593713,duplicate,exact copy of seq 6651,2026-12-14T02:38:12.089296+00:00
+6679,r0594275-bad,missing_field,text_id removed,2026-12-14T02:38:12.629323+00:00
+6762,r0596160,duplicate,exact copy of seq 6762,2026-12-14T02:38:14.309634+00:00
+6783,r0596538-bad,invalid_code,rating_code set to 0,2026-12-14T02:38:14.708881+00:00
+6836,r0597914-bad,missing_field,text_id removed,2026-12-14T02:38:15.768954+00:00
+6851,r0598158-bad,missing_field,text_id removed,2026-12-14T02:38:16.069222+00:00
+6972,r0600830-bad,invalid_code,rating_code set to 4,2026-12-14T02:38:18.489054+00:00
+6985,r0601123-bad,missing_field,rated_at removed,2026-12-14T02:38:18.750089+00:00
+6999,r0601429-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:38:19.029376+00:00
+7040,r0602268,duplicate,exact copy of seq 7040,2026-12-14T02:38:19.869074+00:00
+7084,r0603338-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:38:20.729225+00:00
+7109,r0604093-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:38:21.229018+00:00
+7123,r0604244,duplicate,exact copy of seq 7123,2026-12-14T02:38:21.529074+00:00
+7144,r0604655-bad,missing_field,rated_at removed,2026-12-14T02:38:21.929237+00:00
+7145,r0604720,duplicate,exact copy of seq 7145,2026-12-14T02:38:21.969097+00:00
+7164,r0605090-bad,invalid_code,rating_code set to 7,2026-12-14T02:38:22.329049+00:00
+7168,r0605176-bad,invalid_code,rating_code set to -1,2026-12-14T02:38:22.408840+00:00
+7175,r0605271,duplicate,exact copy of seq 7175,2026-12-14T02:38:22.569203+00:00
+7215,r0606216,duplicate,exact copy of seq 7215,2026-12-14T02:38:23.369549+00:00
+7224,r0606517-bad,missing_field,text_id removed,2026-12-14T02:38:23.530086+00:00
+7227,r0606593-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:38:23.589866+00:00
+7251,r0607144-bad,invalid_code,rating_code set to 0,2026-12-14T02:38:24.069154+00:00
+7288,r0607949-bad,unknown_id,text_id set to 999999999,2026-12-14T02:38:24.809005+00:00
+7388,r0609883,duplicate,exact copy of seq 7388,2026-12-14T02:38:26.828990+00:00
+7416,r0610393-bad,missing_field,annotated_item_id removed,2026-12-14T02:38:27.382774+00:00
+7449,r0610977-bad,missing_field,annotated_item_id removed,2026-12-14T02:38:28.053457+00:00
+7482,r0611768-bad,invalid_code,rating_code set to 0,2026-12-14T02:38:28.688952+00:00
+7491,r0611980-bad,missing_field,rated_at removed,2026-12-14T02:38:28.894395+00:00
+7560,r0613514,duplicate,exact copy of seq 7560,2026-12-14T02:38:30.270068+00:00
+7567,r0613565-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:38:30.389306+00:00
+7581,r0613717-bad,unknown_id,text_id set to 999999999,2026-12-14T02:38:30.669447+00:00
+7603,r0614267,duplicate,exact copy of seq 7603,2026-12-14T02:38:31.129101+00:00
+7698,r0616088-bad,missing_field,annotated_item_id removed,2026-12-14T02:38:33.011632+00:00
+7710,r0616250,duplicate,exact copy of seq 7710,2026-12-14T02:38:33.284837+00:00
+7744,r0617204,duplicate,exact copy of seq 7744,2026-12-14T02:38:33.949300+00:00
+7763,r0617535-bad,missing_field,rated_at removed,2026-12-14T02:38:34.309248+00:00
+7794,r0618294-bad,invalid_code,rating_code set to 7,2026-12-14T02:38:34.928992+00:00
+7831,r0618992-bad,invalid_code,rating_code set to -1,2026-12-14T02:38:35.669087+00:00
+7833,r0619019-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:38:35.709939+00:00
+7861,r0619454-bad,invalid_code,rating_code set to -1,2026-12-14T02:38:36.269386+00:00
+7865,r0619548-bad,missing_field,rating_code removed,2026-12-14T02:38:36.349186+00:00
+7889,r0620189,duplicate,exact copy of seq 7889,2026-12-14T02:38:36.849386+00:00
+7909,r0620562-bad,missing_field,rating_code removed,2026-12-14T02:38:37.229345+00:00
+7949,r0621510-bad,missing_field,rated_at removed,2026-12-14T02:38:38.028899+00:00
+7987,r0622332-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:38:38.789286+00:00
+8066,r0623910-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:38:40.369047+00:00
+8100,r0624604-bad,unknown_id,text_id set to 999999999,2026-12-14T02:38:41.048858+00:00
+8137,r0625286,duplicate,exact copy of seq 8137,2026-12-14T02:38:41.809087+00:00
+8154,r0625759-bad,missing_field,rating_code removed,2026-12-14T02:38:42.129493+00:00
+8203,r0627033-bad,invalid_code,rating_code set to 0,2026-12-14T02:38:43.109758+00:00
+8279,r0628994,duplicate,exact copy of seq 8279,2026-12-14T02:38:44.649265+00:00
+8290,r0629441-bad,invalid_code,rating_code set to 0,2026-12-14T02:38:44.849597+00:00
+8339,r0630535-bad,invalid_code,rating_code set to -1,2026-12-14T02:38:45.828861+00:00
+8389,r0631664-bad,invalid_code,rating_code set to 7,2026-12-14T02:38:46.829284+00:00
+8456,r0633196-bad,invalid_code,rating_code set to 7,2026-12-14T02:38:48.169145+00:00
+8519,r0634421-bad,invalid_code,rating_code set to 0,2026-12-14T02:38:49.429193+00:00
+8543,r0634976-bad,missing_field,annotated_item_id removed,2026-12-14T02:38:49.909193+00:00
+8554,r0635203-bad,missing_field,text_id removed,2026-12-14T02:38:50.129007+00:00
+8559,r0635320-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:38:50.229274+00:00
+8586,r0635928-bad,invalid_code,rating_code set to 4,2026-12-14T02:38:50.769337+00:00
+8599,r0636145-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:38:51.029894+00:00
+8603,r0636223-bad,unknown_id,text_id set to 999999999,2026-12-14T02:38:51.109362+00:00
+8609,r0636358-bad,unknown_id,text_id set to 999999999,2026-12-14T02:38:51.228986+00:00
+8625,r0636654-bad,unknown_id,text_id set to 999999999,2026-12-14T02:38:51.549292+00:00
+8631,r0636782-bad,invalid_code,rating_code set to 0,2026-12-14T02:38:51.669069+00:00
+8742,r0639123,duplicate,exact copy of seq 8742,2026-12-14T02:38:53.910366+00:00
+8760,r0639579,duplicate,exact copy of seq 8760,2026-12-14T02:38:54.269898+00:00
+8796,r0640304-bad,missing_field,text_id removed,2026-12-14T02:38:54.969250+00:00
+8814,r0640675-bad,missing_field,annotated_item_id removed,2026-12-14T02:38:55.329547+00:00
+8827,r0640982,duplicate,exact copy of seq 8827,2026-12-14T02:38:55.608838+00:00
+8864,r0641584-bad,missing_field,rating_code removed,2026-12-14T02:38:56.329830+00:00
+8942,r0643765,duplicate,exact copy of seq 8942,2026-12-14T02:38:57.908940+00:00
+8971,r0644567-bad,invalid_code,rating_code set to 0,2026-12-14T02:38:58.468849+00:00
+8980,r0644754,duplicate,exact copy of seq 8980,2026-12-14T02:38:58.669086+00:00
+9037,r0646001,duplicate,exact copy of seq 9037,2026-12-14T02:38:59.809334+00:00
+9070,r0646755,duplicate,exact copy of seq 9070,2026-12-14T02:39:00.469816+00:00
+9074,r0646762-bad,missing_field,annotated_item_id removed,2026-12-14T02:39:00.528852+00:00
+9108,r0647793-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:39:01.209778+00:00
+9142,r0648695-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:39:01.888882+00:00
+9152,r0649021-bad,invalid_code,rating_code set to 0,2026-12-14T02:39:02.089138+00:00
+9159,r0649140-bad,missing_field,rating_code removed,2026-12-14T02:39:02.229068+00:00
+9162,r0649195-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:39:02.289247+00:00
+9215,r0650403-bad,invalid_code,rating_code set to 7,2026-12-14T02:39:03.349807+00:00
+9224,r0650649-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:39:03.529144+00:00
+9285,r0652273-bad,unknown_id,text_id set to 999999999,2026-12-14T02:39:04.748963+00:00
+9297,r0652530-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:39:04.988925+00:00
+9366,r0654393,duplicate,exact copy of seq 9366,2026-12-14T02:39:06.389100+00:00
+9369,r0654431,duplicate,exact copy of seq 9369,2026-12-14T02:39:06.449179+00:00
+9414,r0655273-bad,invalid_code,rating_code set to -1,2026-12-14T02:39:07.329261+00:00
+9427,r0655710-bad,missing_field,rating_code removed,2026-12-14T02:39:07.588929+00:00
+9431,r0655777-bad,missing_field,rated_at removed,2026-12-14T02:39:07.669034+00:00
+9453,r0656249-bad,missing_field,annotated_item_id removed,2026-12-14T02:39:08.109160+00:00
+9463,r0656561,duplicate,exact copy of seq 9463,2026-12-14T02:39:08.329072+00:00
+9512,r0657893-bad,unknown_id,text_id set to 999999999,2026-12-14T02:39:09.288990+00:00
+9520,r0658032-bad,missing_field,text_id removed,2026-12-14T02:39:09.449748+00:00
+9570,r0658998-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:39:10.449017+00:00
+9621,r0660112,duplicate,exact copy of seq 9621,2026-12-14T02:39:11.489108+00:00
+9637,r0660524-bad,invalid_code,rating_code set to 4,2026-12-14T02:39:11.789184+00:00
+9652,r0660750,duplicate,exact copy of seq 9652,2026-12-14T02:39:12.109184+00:00
+9667,r0661094-bad,invalid_code,rating_code set to 7,2026-12-14T02:39:12.388955+00:00
+9701,r0661837-bad,invalid_code,rating_code set to 4,2026-12-14T02:39:13.069365+00:00
+9793,r0664135-bad,missing_field,rated_at removed,2026-12-14T02:39:14.909209+00:00
+9827,r0664975-bad,unknown_id,text_id set to 999999999,2026-12-14T02:39:15.589218+00:00
+9857,r0665873-bad,invalid_code,rating_code set to 0,2026-12-14T02:39:16.189327+00:00
+9925,r0667573-bad,missing_field,annotated_item_id removed,2026-12-14T02:39:17.549078+00:00
+9952,r0668108-bad,missing_field,rating_code removed,2026-12-14T02:39:18.089312+00:00
+9964,r0668326-bad,missing_field,annotated_item_id removed,2026-12-14T02:39:18.329422+00:00
+9969,r0668439-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:39:18.428976+00:00
+10001,r0669061-bad,missing_field,rating_code removed,2026-12-14T02:39:19.068927+00:00
+10028,r0669645-bad,invalid_code,rating_code set to 7,2026-12-14T02:39:19.608976+00:00
+10096,r0671316-bad,unknown_id,annotated_item_id set to points:999999999,2026-12-14T02:39:20.969142+00:00
+10180,r0672905-bad,unknown_id,paired_item_id set to image:999999999,2026-12-14T02:39:22.648910+00:00
+10281,r0675500-bad,missing_field,text_id removed,2026-12-14T02:39:24.669304+00:00

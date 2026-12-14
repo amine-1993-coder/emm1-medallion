@@ -1,0 +1,12 @@
+.env
+*.zip
+secure-connect-*
+data/
+lake_local/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+secrets/
+lake/
